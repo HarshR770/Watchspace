@@ -1,0 +1,7 @@
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Installed dependencies
+node_modules/
